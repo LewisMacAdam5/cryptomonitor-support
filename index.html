@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>账户监控 - 技术支持</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fafafa;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: linear-gradient(45deg, #FF6B35, #F7931E);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            color: white;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .contact-info {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        .feature-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .feature-list li:before {
+            content: "✓ ";
+            color: #4CAF50;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        .exchange-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .exchange-card {
+            text-align: center;
+            padding: 15px;
+            background: #f5f5f5;
+            border-radius: 8px;
+        }
+        .warning {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            color: #856404;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="app-icon">📊</div>
+        <h1>账户监控</h1>
+        <p>加密货币多交易所账户统一监控工具</p>
+        <p style="color: #666; font-size: 14px;">版本 1.0 | iOS应用</p>
+    </div>
+
+    <div class="section">
+        <h2>🎯 应用简介</h2>
+        <p>账户监控是一款专为加密货币投资者设计的多交易所账户统一管理工具。通过安全的API集成，让您能够在一个应用内实时监控多个交易所的账户状态、资产余额和持仓情况。</p>
+    </div>
+
+    <div class="section">
+        <h2>🏢 支持的交易所</h2>
+        <div class="exchange-grid">
+            <div class="exchange-card">
+                <div style="font-size: 24px; color: #F0B90B;">🟡</div>
+                <strong>币安 Binance</strong>
+            </div>
+            <div class="exchange-card">
+                <div style="font-size: 24px; color: #0052FF;">🔵</div>
+                <strong>欧易 OKX</strong>
+            </div>
+            <div class="exchange-card">
+                <div style="font-size: 24px; color: #F7A600;">🟡</div>
+                <strong>Bybit</strong>
+            </div>
+            <div class="exchange-card">
+                <div style="font-size: 24px; color: #2ebd85;">🟢</div>
+                <strong>火币 Huobi</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>✨ 主要功能</h2>
+        <ul class="feature-list">
+            <li>多交易所API配置统一管理</li>
+            <li>实时账户余额和资产监控</li>
+            <li>合约持仓状态实时跟踪</li>
+            <li>二维码扫描快速配置导入</li>
+            <li>配置文件批量导入导出</li>
+            <li>WebSocket实时数据同步</li>
+            <li>本地加密安全存储</li>
+            <li>支持Face ID/Touch ID验证</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>🔒 隐私与安全</h2>
+        <div style="background: #e8f5e8; padding: 15px; border-radius: 8px; margin: 15px 0;">
+            <h3>🛡️ 数据安全保障</h3>
+            <ul>
+                <li><strong>本地存储：</strong>所有API密钥和账户数据均存储在您的设备本地</li>
+                <li><strong>零上传：</strong>不会上传任何敏感信息到外部服务器</li>
+                <li><strong>加密保护：</strong>支持设备生物识别安全验证</li>
+                <li><strong>权限最小化：</strong>仅申请必要的系统权限</li>
+            </ul>
+        </div>
+        
+        <h3>📱 权限说明</h3>
+        <ul>
+            <li><strong>相机权限：</strong>仅用于二维码扫描API配置，不保存图像</li>
+            <li><strong>文件访问：</strong>用于配置文件的导入导出功能</li>
+            <li><strong>网络访问：</strong>连接交易所API获取实时数据</li>
+        </ul>
+    </div>
+
+    <div class="contact-info">
+        <h2>📞 技术支持</h2>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div>
+                <p><strong>应用版本：</strong>1.0</p>
+                <p><strong>支持系统：</strong>iOS 15.0+</p>
+                <p><strong>开发者：</strong>个人独立开发</p>
+            </div>
+            <div>
+                <p><strong>反馈渠道：</strong>App Store 应用评论</p>
+                <p><strong>更新频率：</strong>根据用户反馈定期更新</p>
+            </div>
+        </div>
+        
+        <h3>❓ 常见问题解答</h3>
+        <details style="margin: 10px 0;">
+            <summary style="cursor: pointer; font-weight: bold;">API连接失败怎么办？</summary>
+            <p style="margin: 10px 0; padding-left: 20px;">请检查：1）API密钥是否正确；2）API权限是否包含查询账户信息；3）网络连接是否正常；4）交易所API服务是否正常。</p>
+        </details>
+        
+        <details style="margin: 10px 0;">
+            <summary style="cursor: pointer; font-weight: bold;">数据不更新怎么解决？</summary>
+            <p style="margin: 10px 0; padding-left: 20px;">请尝试：1）检查网络连接；2）重新启动应用；3）重新配置API连接；4）确认交易所API限制。</p>
+        </details>
+        
+        <details style="margin: 10px 0;">
+            <summary style="cursor: pointer; font-weight: bold;">如何保证API安全？</summary>
+            <p style="margin: 10px 0; padding-left: 20px;">建议：1）使用只读权限的API密钥；2）启用IP白名单；3）定期更换API密钥；4）开启设备锁屏保护。</p>
+        </details>
+    </div>
+
+    <div class="warning">
+        <h3>⚠️ 重要提醒</h3>
+        <ul style="margin: 10px 0;">
+            <li>本应用仅用于账户信息查看和监控，不提供任何交易功能</li>
+            <li>请确保从官方App Store下载，避免使用盗版或修改版本</li>
+            <li>建议使用只读权限的API密钥，确保账户安全</li>
+            <li>投资有风险，请根据自身情况谨慎决策</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>📄 免责声明</h2>
+        <p>本应用为工具软件，仅用于账户信息的查看和监控，不提供投资建议或交易服务。用户在使用过程中的任何投资决策和可能产生的损失，开发者不承担任何责任。请用户理性投资，注意风险控制。</p>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; color: #666; font-size: 14px;">
+        <p>© 2025 账户监控 App. 保留所有权利。</p>
+        <p>Made with ❤️ for crypto investors</p>
+    </div>
+</body>
+</html>
